@@ -1,0 +1,725 @@
+/* Blog Content Styles - Enhanced for robustness and compatibility */
+
+/* Reset and base styles for blog content */
+.blog-content {
+  color: inherit;
+  line-height: 1.7;
+  word-wrap: break-word;
+}
+
+/* Headings with better hierarchy and spacing */
+.blog-content h1 {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  font-weight: 800;
+  margin: 2rem 0 1rem 0;
+  color: #111827;
+  scroll-margin-top: 2rem;
+}
+
+.blog-content h2 {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 700;
+  margin: 2rem 0 1rem 0;
+  color: #1f2937;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e5e7eb;
+  scroll-margin-top: 2rem;
+}
+
+.blog-content h3 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.75rem 0;
+  color: #374151;
+  scroll-margin-top: 1.5rem;
+}
+
+.blog-content h4 {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+  margin: 1.25rem 0 0.5rem 0;
+  color: #4b5563;
+}
+
+.blog-content h5,
+.blog-content h6 {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 500;
+  margin: 1rem 0 0.5rem 0;
+  color: #6b7280;
+}
+
+/* Paragraphs and text elements */
+.blog-content p {
+  margin: 1.25rem 0;
+  color: #374151;
+  line-height: 1.8;
+}
+
+.blog-content strong {
+  font-weight: 600;
+  color: inherit;
+}
+
+.blog-content em {
+  font-style: italic;
+  color: inherit;
+}
+
+/* Links with smooth transitions and focus states */
+.blog-content a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.blog-content a:hover {
+  color: #1d4ed8;
+  text-decoration-thickness: 2px;
+}
+
+.blog-content a:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Lists with better spacing and styling */
+.blog-content ul,
+.blog-content ol {
+  margin: 1.25rem 0;
+  padding-left: 1.625rem;
+}
+
+.blog-content li {
+  margin: 0.5rem 0;
+  color: #374151;
+  line-height: 1.7;
+}
+
+.blog-content ul li {
+  list-style-type: disc;
+}
+
+.blog-content ol li {
+  list-style-type: decimal;
+}
+
+.blog-content li > p {
+  margin: 0.5rem 0;
+}
+
+/* Blockquotes with elegant styling */
+.blog-content blockquote {
+  background: linear-gradient(90deg, #f3f4f6 0%, transparent 100%);
+  border-left: 4px solid #3b82f6;
+  margin: 1.5rem 0;
+  padding: 1.5rem 1.5rem 1.5rem 2rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  font-style: italic;
+  position: relative;
+}
+
+.blog-content blockquote p {
+  margin: 0;
+  color: #4b5563;
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+.blog-content blockquote::before {
+  content: '"';
+  font-size: 3rem;
+  color: #3b82f6;
+  opacity: 0.3;
+  position: absolute;
+  left: 0.5rem;
+  top: 0.5rem;
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+/* Code blocks with syntax highlighting support */
+.blog-content pre {
+  background-color: #1f2937 !important;
+  padding: 1.5rem !important;
+  border-radius: 0.75rem !important;
+  overflow-x: auto !important;
+  margin: 1.75rem 0 !important;
+  border: 1px solid #374151 !important;
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+  max-width: 100%;
+}
+
+.blog-content pre code {
+  background-color: transparent !important;
+  padding: 0 !important;
+  color: #e5e7eb !important;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', 'Consolas', monospace !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+}
+
+.blog-content code:not(pre code) {
+  background-color: #f3f4f6;
+  color: #dc2626;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', 'Consolas', monospace;
+  border: 1px solid #e5e7eb;
+}
+
+/* Tables with responsive design */
+.table-container {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  border: 1px solid #e5e7eb;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
+
+.dark .table-container {
+  border-color: #374151;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.table-container table {
+  width: 100%;
+  min-width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0;
+}
+
+.table-container thead {
+  background-color: #f9fafb;
+}
+
+.dark .table-container thead {
+  background-color: #1f2937;
+}
+
+.table-container th {
+  padding: 0.75rem 1.5rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.dark .table-container th {
+  color: #9ca3af;
+  border-bottom-color: #374151;
+}
+
+/* Table cells */
+.table-container td {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  color: #1f2937;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  vertical-align: top;
+  background-color: #ffffff;
+}
+
+.dark .table-container td {
+  color: #f3f4f6;
+  border-bottom-color: #374151;
+  background-color: #111827;
+}
+
+/* Zebra striping for rows */
+.table-container tbody tr:nth-child(odd) td {
+  background-color: #f9fafb;
+}
+
+.dark .table-container tbody tr:nth-child(odd) td {
+  background-color: #1f2937;
+}
+
+/* Hover effect */
+.table-container tbody tr:hover td {
+  background-color: #f3f4f6;
+}
+
+.dark .table-container tbody tr:hover td {
+  background-color: #1f2937;
+  opacity: 0.9;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .table-container th,
+  .table-container td {
+    padding: 0.75rem 1rem;
+    font-size: 0.8125rem;
+  }
+  
+  .table-container th:first-child,
+  .table-container td:first-child {
+    padding-left: 1rem;
+  }
+  
+  .table-container th:last-child,
+  .table-container td:last-child {
+    padding-right: 1rem;
+  }
+}
+
+/* Clean up any remaining table styles that might conflict with our new table styles */
+/* Images with responsive behavior - enhanced to ensure proper sizing */
+.blog-content img,
+.blog-content figure img {
+  max-width: 100% !important;
+  height: auto !important;
+  width: auto !important;
+  display: block;
+  margin: 1rem auto;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+/* Force all images to respect container */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.blog-content img:hover {
+  transform: scale(1.02);
+}
+
+.blog-content figure {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.blog-content figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Iframe and embed responsive handling */
+.blog-content iframe,
+.blog-content video {
+  width: 100%;
+  border-radius: 0.75rem;
+  margin: 2rem 0;
+  border: 1px solid #e5e7eb;
+  display: block;
+  aspect-ratio: 16/9;
+  max-width: 100%;
+}
+
+/* Horizontal rules */
+.blog-content hr {
+  margin: 2.5rem 0;
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, #e5e7eb 50%, transparent 100%);
+}
+
+/* Custom classes for special content */
+.blog-content .note {
+  background-color: #eff6ff;
+  border-left: 4px solid #3b82f6;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.blog-content .warning {
+  background-color: #fef3c7;
+  border-left: 4px solid #f59e0b;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.blog-content .tip {
+  background-color: #ecfdf5;
+  border-left: 4px solid #10b981;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+/* DARK MODE STYLES */
+.blog-content.dark,
+.dark .blog-content {
+  color: #e5e7eb;
+}
+
+.blog-content.dark h1,
+.dark .blog-content h1 {
+  color: #f9fafb;
+}
+
+.blog-content.dark h2,
+.dark .blog-content h2 {
+  color: #f3f4f6;
+  border-bottom-color: #374151;
+}
+
+.blog-content.dark h3,
+.dark .blog-content h3 {
+  color: #e5e7eb;
+}
+
+.blog-content.dark h4,
+.dark .blog-content h4 {
+  color: #d1d5db;
+}
+
+.blog-content.dark h5,
+.dark .blog-content h5,
+.blog-content.dark h6,
+.dark .blog-content h6 {
+  color: #9ca3af;
+}
+
+.blog-content.dark p,
+.dark .blog-content p {
+  color: #d1d5db;
+}
+
+.blog-content.dark a,
+.dark .blog-content a {
+  color: #60a5fa;
+}
+
+.blog-content.dark a:hover,
+.dark .blog-content a:hover {
+  color: #93c5fd;
+}
+
+.blog-content.dark blockquote,
+.dark .blog-content blockquote {
+  background: linear-gradient(90deg, #1f2937 0%, transparent 100%);
+  border-left-color: #60a5fa;
+}
+
+.blog-content.dark blockquote p,
+.dark .blog-content blockquote p {
+  color: #d1d5db;
+}
+
+.blog-content.dark code:not(pre code),
+.dark .blog-content code:not(pre code) {
+  background-color: #374151;
+  color: #f87171;
+  border-color: #4b5563;
+}
+
+.blog-content.dark table,
+.dark .blog-content table {
+  background: #111827;
+}
+
+.blog-content.dark th,
+.dark .blog-content th {
+  background-color: #1f2937;
+  color: #9ca3af;
+  border-bottom-color: #374151;
+}
+
+.blog-content.dark td,
+.dark .blog-content td {
+  color: #d1d5db;
+  border-bottom-color: #374151;
+}
+
+.blog-content.dark tr:hover td,
+.dark .blog-content tr:hover td {
+  background-color: #1f2937;
+}
+
+.blog-content.dark iframe,
+.blog-content.dark video,
+.dark .blog-content iframe,
+.dark .blog-content video {
+  border-color: #374151;
+}
+
+.blog-content.dark hr,
+.dark .blog-content hr {
+  background: linear-gradient(90deg, transparent 0%, #374151 50%, transparent 100%);
+}
+
+.blog-content.dark .note,
+.dark .blog-content .note {
+  background-color: #1e3a8a;
+  border-left-color: #60a5fa;
+}
+
+.blog-content.dark .warning,
+.dark .blog-content .warning {
+  background-color: #78350f;
+  border-left-color: #fbbf24;
+}
+
+.blog-content.dark .tip,
+.dark .blog-content .tip {
+  background-color: #064e3b;
+  border-left-color: #34d399;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .blog-content h1 {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    margin: 1.5rem 0 0.75rem 0;
+  }
+  
+  .blog-content h2 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin: 1.5rem 0 0.75rem 0;
+  }
+  
+  .blog-content h3 {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    margin: 1.25rem 0 0.5rem 0;
+  }
+  
+  .blog-content pre {
+    padding: 1rem !important;
+    margin: 1.25rem 0 !important;
+    border-radius: 0.5rem !important;
+  }
+  
+  .blog-content blockquote {
+    padding: 1rem 1rem 1rem 1.5rem;
+    margin: 1.25rem 0;
+  }
+  
+  .blog-content blockquote::before {
+    font-size: 2rem;
+    left: 0.25rem;
+    top: 0.25rem;
+  }
+  
+  .blog-content th,
+  .blog-content td {
+    padding: 0.75rem 1rem;
+  }
+  
+  .blog-content .table-container {
+    margin: 1.5rem -1rem;
+    width: calc(100% + 2rem);
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .blog-content a {
+    text-decoration: underline solid 2px;
+  }
+  
+  .blog-content th {
+    border-bottom: 3px solid;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .blog-content a,
+  .blog-content img {
+    transition: none;
+  }
+  
+  .blog-content img:hover {
+    transform: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .blog-content {
+    color: black !important;
+    font-size: 12pt;
+    line-height: 1.6;
+  }
+  
+  .blog-content h1,
+  .blog-content h2,
+  .blog-content h3 {
+    color: black !important;
+    page-break-after: avoid;
+  }
+  
+  .blog-content pre {
+    background-color: #f8f8f8 !important;
+    border: 1px solid #ccc !important;
+  }
+  
+  .blog-content a {
+    color: #0000ee !important;
+    text-decoration: underline !important;
+  }
+  
+  .blog-content img {
+    max-width: 100% !important;
+    height: auto !important;
+    page-break-inside: avoid;
+  }
+  
+  .blog-content blockquote,
+  .blog-content table,
+  .blog-content pre {
+    page-break-inside: avoid;
+  }
+}
+
+
+
+
+/* Fix for list items - ensure proper contrast */
+.blog-content ol,
+.blog-content ul {
+  margin: 1.25rem 0;
+  padding-left: 1.625rem;
+}
+
+.blog-content li {
+  margin: 0.5rem 0;
+  color: #374151; /* Dark gray for light mode */
+  line-height: 1.7;
+}
+
+.blog-content ol li {
+  list-style-type: decimal;
+  color: #374151; /* Ensure numbers are visible */
+}
+
+.blog-content ul li {
+  list-style-type: disc;
+  color: #374151; /* Ensure bullets are visible */
+}
+
+/* Make sure list markers (numbers/bullets) are visible */
+.blog-content ol li::marker {
+  color: #4b5563; /* Slightly darker for markers */
+  font-weight: 500;
+}
+
+.blog-content ul li::marker {
+  color: #4b5563; /* Slightly darker for bullets */
+}
+
+/* DARK MODE FIXES */
+.blog-content.dark li,
+.dark .blog-content li {
+  color: #d1d5db; /* Light gray for dark mode */
+}
+
+.blog-content.dark ol li::marker,
+.dark .blog-content ol li::marker {
+  color: #e5e7eb; /* Light color for numbers in dark mode */
+}
+
+.blog-content.dark ul li::marker,
+.dark .blog-content ul li::marker {
+  color: #e5e7eb; /* Light color for bullets in dark mode */
+}
+
+/* Specific fix for your content structure */
+.blog-content h3 + ol,
+.blog-content h3 + ul {
+  margin-top: 0.5rem;
+}
+
+.blog-content h4 + ol,
+.blog-content h4 + ul {
+  margin-top: 0.5rem;
+}
+
+/* Table fixes for better visibility */
+.blog-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  background: white;
+}
+
+.blog-content th {
+  background-color: #f8fafc;
+  color: #374151; /* Dark text for headers */
+  font-weight: 600;
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+}
+
+.blog-content td {
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  color: #374151; /* Dark text for table cells */
+  vertical-align: top;
+}
+
+/* Dark mode table styles */
+.dark .blog-content table {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+.dark .blog-content th {
+  background-color: #374151;
+  color: #f9fafb;
+  border-color: #4b5563;
+}
+
+.dark .blog-content td {
+  color: #e5e7eb;
+  border-color: #4b5563;
+}
+
+.dark .blog-content tr:nth-child(even) {
+  background-color: #1f2937;
+}
+
+.dark .blog-content tr:hover td {
+  background-color: #374151;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .blog-content table {
+    font-size: 0.8rem;
+  }
+  
+  .blog-content th,
+  .blog-content td {
+    padding: 0.5rem 0.75rem;
+  }
+}
+
+/* Ensure all text has proper contrast */
+.blog-content *:not(pre code) {
+  color: inherit !important;
+}
+
+/* Force list items to inherit proper colors */
+.blog-content li,
+.blog-content li * {
+  color: inherit !important;
+}

@@ -75,7 +75,10 @@ export default function ContactPage() {
                                 <div>
                                     <h3 className="text-lg font-semibold mb-1">Location</h3>
                                     <p className="text-gray-600 dark:text-gray-300 text-lg">
-                                        Malda, West Bengal, India
+                                        Rishi Bankim Chandra Municipal Market,<br />
+                                        B.G. Road, P.O.- Mokdumpur,<br />
+                                        P.S.- English Bazar, Dist.- Malda,<br />
+                                        West Bengal, PIN- 732103, India
                                     </p>
                                 </div>
                             </div>

@@ -12,19 +12,14 @@ export function JsonLdScript() {
     "telephone": "+91 73845 23907",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "X5WC+3Q5, Nityanandapur Rd, Nityanandapur",
+      "streetAddress": "Rishi Bankim Chandra Municipal Market, B.G. Road, P.O.- Mokdumpur, P.S.- English Bazar",
       "addressLocality": "Malda",
       "addressRegion": "West Bengal",
-      "postalCode": "732142",
+      "postalCode": "732103",
       "addressCountry": "IN"
     },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 24.995139,
-      "longitude": 88.172000
-    },
     "sameAs": [
-      "https://maps.app.goo.gl/BweyMfgFa4WgkLdV9",
+      "https://www.google.com/maps/search/?api=1&query=Rishi%20Bankim%20Chandra%20Municipal%20Market%2C%20B.G.%20Road%2C%20Mokdumpur%2C%20Malda%20732103",
       "https://www.facebook.com/share/1G5LyLDRGb/"
     ],
     "description": "Shadhana Occult World offers astrology, vastu consultation, tarot reading, numerology, and other spiritual services in Malda, West Bengal.",
@@ -33,7 +28,7 @@ export function JsonLdScript() {
     "paymentAccepted": "Cash, UPI, Bank Transfer",
     "areaServed": "IN",
     "logo": "https://shadhanaoccultworld.in/images/logo_new.jpeg",
-    "hasMap": "https://maps.app.goo.gl/BweyMfgFa4WgkLdV9"
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Rishi%20Bankim%20Chandra%20Municipal%20Market%2C%20B.G.%20Road%2C%20Mokdumpur%2C%20Malda%20732103"
   };
 
   return (

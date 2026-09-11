@@ -75,10 +75,10 @@ const Footer = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
                 <span className="text-gray-600 dark:text-gray-300">
-                  X5WG+55P Juthi Kunjo Park,<br />
-                  Santipur Rd, Sakarmma,<br />
-                  Dilalpur, West Bengal 732101,<br />
-                  India
+                  Rishi Bankim Chandra Municipal Market,<br />
+                  B.G. Road, P.O.- Mokdumpur,<br />
+                  P.S.- English Bazar, Dist.- Malda,<br />
+                  West Bengal, PIN- 732103, India
                 </span>
               </div>
               <div className="flex items-center">
